@@ -1,0 +1,7 @@
+egress:
+  - topic: chatter
+    type: std_msgs/msg/String
+    qos: auto
+ingress:
+  - pattern: "*/chatter"
+    qos: auto

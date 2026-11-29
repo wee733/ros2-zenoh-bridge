@@ -1,0 +1,8 @@
+/**:
+  ros__parameters:
+    # Assign a unique identity to each participant on a shared Zenoh network.
+    agent_id: robot1
+    robot_type: robot
+    api_bind_host: 127.0.0.1
+    api_port: 17447
+    default_preset: empty
